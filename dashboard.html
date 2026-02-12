@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h2>Dashboard</h2>
+
+<button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+<div class="card-container">
+    <div class="card">
+        <h3>Total Books</h3>
+        <p id="totalBooks">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Issued Books</h3>
+        <p id="issuedCount">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Active Memberships</h3>
+        <p id="activeMembers">0</p>
+    </div>
+</div>
+
+<hr>
+
+<div id="maintenanceMenu">
+    <h3>Maintenance</h3>
+    <a href="maintenance/addBook.html">Add Book</a><br>
+    <a href="maintenance/addMembership.html">Add Membership</a><br>
+    <a href="maintenance/updateMembership.html">Update Membership</a><br>
+</div>
+
+<div>
+    <h3>Transactions</h3>
+    <a href="transactions/bookAvailable.html">Book Available</a><br>
+    <a href="transactions/returnBook.html">Return Book</a><br>
+</div>
+
+<div>
+    <h3>Reports</h3>
+    <a href="reports/reports.html">View Reports</a><br>
+</div>
+
+<button onclick="logout()">Logout</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>

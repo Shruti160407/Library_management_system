@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fine Payment</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h2>Fine Payment</h2>
+
+<p>Book Name: <span id="bookName"></span></p>
+<p>Issue Date: <span id="issueDate"></span></p>
+<p>Expected Return Date: <span id="expectedReturn"></span></p>
+<p>Actual Return Date: <span id="actualReturn"></span></p>
+
+<p>Fine Amount: ₹<span id="fineAmount"></span></p>
+
+<label>
+    <input type="checkbox" id="finePaid">
+    Fine Paid
+</label>
+
+<br><br>
+
+<input type="text" id="remarks" placeholder="Remarks (Optional)"><br><br>
+
+<button onclick="completeReturn()">Confirm</button>
+
+<p id="error" class="error"></p>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

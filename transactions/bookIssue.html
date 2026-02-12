@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Issue Book</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h2>Issue Book</h2>
+
+<input type="text" id="bookName" readonly><br><br>
+<input type="text" id="authorName" readonly><br><br>
+
+<label>Issue Date:</label><br>
+<input type="date" id="issueDate"><br><br>
+
+<label>Return Date:</label><br>
+<input type="date" id="returnDate"><br><br>
+
+<input type="text" id="remarks" placeholder="Remarks (Optional)"><br><br>
+
+<button onclick="issueBook()">Confirm Issue</button>
+
+<p id="error" class="error"></p>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

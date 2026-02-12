@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Available</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h2>Search Book</h2>
+
+<input type="text" id="searchName" placeholder="Enter Book Name">
+
+<br><br>
+
+<select id="searchType">
+    <option value="">Select Type</option>
+    <option value="book">Book</option>
+    <option value="movie">Movie</option>
+</select>
+
+<br><br>
+
+<button onclick="searchBook()">Search</button>
+
+<p id="error" class="error"></p>
+
+<div id="results"></div>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

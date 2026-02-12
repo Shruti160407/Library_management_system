@@ -1,0 +1,125 @@
+body {
+    background: #f7c59f;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+input {
+    background-color: #c7ccdb;
+    padding: 8px;
+    width: 250px;
+}
+
+button {
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 200px;
+    background: #f4f4f4;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 0;
+}
+
+.card p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+
+
+
+body {
+    background-color: #f4f6f9;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.report-container {
+    width: 90%;
+    margin: auto;
+    padding: 30px;
+}
+
+.primary-btn {
+    padding: 10px 20px;
+    background-color: #3498db;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.primary-btn:hover {
+    background-color: #2980b9;
+}
+
+.report-section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.report-section h3 {
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th {
+    background-color: #3498db;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 8px;
+    text-align: center;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+
+.dark-mode {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .report-section {
+    background-color: #2c2c2c;
+}
+
+.dark-mode table th {
+    background-color: #444;
+}
+

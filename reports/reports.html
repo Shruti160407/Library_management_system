@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reports</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="report-container">
+
+    <h2>Library Reports</h2>
+
+    <button class="primary-btn" onclick="loadReports()">Generate Reports</button>
+
+     <input type="text" id="reportSearch" placeholder="Search Books...">
+<button onclick="searchReport()">Search</button>
+
+
+    <div class="report-section">
+        <h3>Available Books</h3>
+        <div id="availableBooks"></div>
+    </div>
+
+    <div class="report-section">
+        <h3>Issued Books</h3>
+        <div id="issuedBooks"></div>
+    </div>
+
+    <div class="report-section">
+        <h3>Membership Report</h3>
+        <div id="membershipReport"></div>
+    </div>
+
+    <div class="report-section">
+        <h3>Transaction History</h3>
+        <div id="transactionHistory"></div>
+    </div>
+
+    <div class="report-section">
+        <h3>Books Overview Chart</h3>
+        <div style="height:300px;">
+        <canvas id="booksChart"></canvas>
+        </div>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../js/script.js"></script>
+
+</body>
+</html>

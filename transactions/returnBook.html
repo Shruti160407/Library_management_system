@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Return Book</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h2>Return Book</h2>
+
+<input type="text" id="bookName" readonly><br><br>
+<input type="text" id="authorName" readonly><br><br>
+
+<input type="text" id="serialNo" placeholder="Serial Number"><br><br>
+
+<label>Issue Date:</label><br>
+<input type="date" id="issueDate" readonly><br><br>
+
+<label>Return Date:</label><br>
+<input type="date" id="returnDate"><br><br>
+
+<button onclick="confirmReturn()">Confirm Return</button>
+
+<p id="error" class="error"></p>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

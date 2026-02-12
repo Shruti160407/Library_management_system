@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Book</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h2>Update Book</h2>
+
+<input type="text" id="searchBookId" placeholder="Enter Book ID"><br><br>
+<button onclick="loadBook()">Load Book</button>
+
+<hr>
+
+<div id="updateSection" style="display:none;">
+
+<label>
+    <input type="radio" name="type" value="book" checked> Book
+</label>
+
+<label>
+    <input type="radio" name="type" value="movie"> Movie
+</label>
+
+<br><br>
+
+<input type="text" id="bookName"><br><br>
+<input type="text" id="authorName"><br><br>
+<input type="text" id="serialNo"><br><br>
+
+<button onclick="updateBook()">Update Book</button>
+
+</div>
+
+<p id="error" class="error"></p>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
